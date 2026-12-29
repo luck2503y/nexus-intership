@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Responsive multi-section landing page created for Nexus Internship Full Stack Development Assignment 2."
+  />
+  <title>DevNote — Organized Workspace for Developers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a href="#top" class="brand">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" />
+            <path d="M8 9h8" />
+            <path d="M8 13h5" />
+          </svg>
+          <span>DevNote</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+
+        <a href="#newsletter" class="btn btn-outline nav-cta">Join Beta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Step 1: Hero Banner Section -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Built for focused developers</p>
+          <h1>Keep your notes, snippets, and tasks in one calm place.</h1>
+          <p class="hero-subtitle">
+            DevNote helps students and engineering teams document ideas, organize
+            reusable code snippets, and ship projects without tab overload.
+          </p>
+          <div class="hero-actions">
+            <a href="#newsletter" class="btn btn-primary">Get Started Free</a>
+            <a href="#features" class="btn btn-outline">Explore Features</a>
+          </div>
+          <p class="hero-meta">Free for students &middot; No credit card required</p>
+        </div>
+
+        <aside class="hero-preview" aria-label="Product workspace preview">
+          <div class="preview-bar">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="preview-title">sprint-checklist.md</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-row preview-row-active">
+              <span class="preview-check">&#10003;</span>
+              <div>
+                <strong>Responsive Hero Banner</strong>
+                <p>Clear headline, subtitle, and primary CTA button.</p>
+              </div>
+            </div>
+            <div class="preview-row">
+              <span class="preview-check">&#10003;</span>
+              <div>
+                <strong>3-Column Feature Grid</strong>
+                <p>CSS Grid layout that stacks cleanly on mobile.</p>
+              </div>
+            </div>
+            <div class="preview-row">
+              <span class="preview-check preview-check-muted"></span>
+              <div>
+                <strong>Newsletter Updates</strong>
+                <p>Weekly frontend tips and release highlights.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Step 2: 3-Column Feature Overview Grid -->
+    <section id="features" class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Why DevNote</p>
+          <h2 id="features-heading">Everything you need to stay organized</h2>
+          <p>
+            A lightweight, distraction-free workflow designed for fast learning
+            and clean documentation.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <path d="M14 2v6h6" />
+                <path d="M8 13h8" />
+                <path d="M8 17h5" />
+              </svg>
+            </div>
+            <h3>Structured Notes</h3>
+            <p>
+              Write clean Markdown notes with clear headings, checklists, and
+              searchable tags so every assignment stays easy to review.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m16 18 6-6-6-6" />
+                <path d="m8 6-6 6 6 6" />
+              </svg>
+            </div>
+            <h3>Snippet Library</h3>
+            <p>
+              Save reusable HTML, CSS, and JavaScript patterns right alongside
+              your project notes and copy them in one click.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8" />
+                <path d="M12 17v4" />
+              </svg>
+            </div>
+            <h3>Responsive Anywhere</h3>
+            <p>
+              Access your workspace comfortably on desktop monitors, tablets, or
+              phones with fluid layouts that adapt to every screen size.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supporting Overview Strip -->
+    <section id="workflow" class="section section-alt" aria-labelledby="workflow-heading">
+      <div class="container workflow-grid">
+        <div>
+          <p class="section-eyebrow">Simple Workflow</p>
+          <h2 id="workflow-heading">Designed for clarity from day one</h2>
+          <p class="workflow-text">
+            Capture what you learn during each sprint, turn notes into working
+            prototypes, and share clean repositories with mentors or teammates.
+          </p>
+        </div>
+        <ol class="workflow-steps">
+          <li>
+            <strong>Capture ideas fast</strong>
+            <span>Drop links, commands, and assignment requirements in seconds.</span>
+          </li>
+          <li>
+            <strong>Organize by milestone</strong>
+            <span>Keep tasks grouped cleanly by week, topic, or project repo.</span>
+          </li>
+          <li>
+            <strong>Review and ship</strong>
+            <span>Check off finished steps and share polished work confidently.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Step 3: Newsletter Subscription Form -->
+    <section id="newsletter" class="section" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-card">
+          <div class="newsletter-copy">
+            <p class="section-eyebrow">Stay Updated</p>
+            <h2 id="newsletter-heading">Subscribe to our weekly developer digest</h2>
+            <p>
+              Get practical HTML, CSS, and frontend layout tips plus early access
+              to new DevNote features. No spam, unsubscribe anytime.
+            </p>
+          </div>
+
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="subscriber-name">Full Name</label>
+                <input
+                  id="subscriber-name"
+                  name="name"
+                  type="text"
+                  placeholder="Lucky Sisodiya"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="subscriber-email">Email Address</label>
+                <input
+                  id="subscriber-email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Subscribe
+            </button>
+
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 DevNote &middot; Built by Lucky Sisodiya</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="https://github.com/luck2503y/nexus-intership" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById("newsletter-form");
+    const feedback = document.getElementById("form-feedback");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("subscriber-name").value.trim();
+      const email = document.getElementById("subscriber-email").value.trim();
+
+      if (!name || !email || !email.includes("@")) {
+        feedback.textContent = "Please enter your name and a valid email address.";
+        feedback.className = "form-feedback is-error";
+        return;
+      }
+
+      feedback.textContent = "Thanks, " + name + "! You are subscribed to the DevNote digest.";
+      feedback.className = "form-feedback is-success";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
