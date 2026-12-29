@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Profile avatar illustration">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6F4F1" />
+      <stop offset="100%" stop-color="#D1EAE4" />
+    </linearGradient>
+    <clipPath id="circle">
+      <circle cx="120" cy="120" r="118" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="240" height="240" fill="url(#bg)" />
+    <!-- Subtle geometric accent rings -->
+    <circle cx="195" cy="48" r="52" fill="#0F766E" fill-opacity="0.08" />
+    <circle cx="42" cy="198" r="60" fill="#0F766E" fill-opacity="0.06" />
+    <!-- Shoulders / torso -->
+    <path d="M36 248c8-50 40-78 84-78s76 28 84 78" fill="#0F766E" />
+    <!-- Collar accent -->
+    <path d="M98 172l22 26 22-26" fill="none" stroke="#E6F4F1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- Neck -->
+    <rect x="104" y="140" width="32" height="36" rx="14" fill="#E6B89C" />
+    <!-- Head -->
+    <ellipse cx="120" cy="108" rx="40" ry="46" fill="#F1C7AD" />
+    <!-- Hair -->
+    <path d="M80 104c0-30 17-50 41-50 24 0 40 18 40 48-6-10-14-17-25-20-16-4-32-2-44 6-5 3-9 9-12 16z" fill="#1E293B" />
+    <path d="M80 102c-2-18 6-38 22-44-6 10-8 24-7 38z" fill="#1E293B" />
+    <!-- Eyes -->
+    <circle cx="105" cy="108" r="3.2" fill="#1E293B" />
+    <circle cx="135" cy="108" r="3.2" fill="#1E293B" />
+    <!-- Smile -->
+    <path d="M107 127c4 5 22 5 26 0" fill="none" stroke="#7C4D3A" stroke-width="2.6" stroke-linecap="round" />
+    <!-- Subtle glasses frame -->
+    <rect x="93" y="99" width="23" height="17" rx="5" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-opacity="0.7" />
+    <rect x="124" y="99" width="23" height="17" rx="5" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-opacity="0.7" />
+    <line x1="116" y1="107" x2="124" y2="107" stroke="#0F766E" stroke-width="2.2" stroke-opacity="0.7" />
+  </g>
+  <circle cx="120" cy="120" r="118" fill="none" stroke="#0F766E" stroke-width="2" stroke-opacity="0.22" />
+</svg>

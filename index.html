@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal profile webpage created for Nexus Internship Full Stack Development Assignment 1."
+  />
+  <title>Lucky Sisodiya — Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#top" class="brand">Personal Profile</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#links">Connect</a></li>
+        </ul>
+      </nav>
+
+      <div id="top" class="hero">
+        <figure class="avatar-frame">
+          <img
+            src="assets/profile.svg"
+            alt="Portrait illustration of Lucky Sisodiya"
+            width="160"
+            height="160"
+            class="avatar"
+          />
+        </figure>
+
+        <div class="hero-content">
+          <p class="eyebrow">Full Stack Development Intern · Nexus</p>
+          <h1>Lucky Sisodiya</h1>
+          <p class="tagline">
+            Aspiring full-stack developer building clean, accessible, and
+            responsive web experiences with modern web standards.
+          </p>
+          <div class="hero-actions">
+            <a href="#links" class="button button-primary">Get in touch</a>
+            <a
+              href="https://github.com/luck2503y"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-secondary"
+            >
+              View GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section id="about" class="card" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>
+        Hello! I am an aspiring web developer currently enrolled in the
+        <strong>Nexus Full Stack Development Internship</strong>. I enjoy
+        turning ideas into well-structured, readable interfaces using semantic
+        HTML and thoughtful CSS layout principles.
+      </p>
+      <p>
+        My current focus is strengthening core frontend fundamentals—document
+        structure, responsive layouts, accessibility, and clean code
+        organization—before moving deeper into JavaScript frameworks and
+        backend APIs.
+      </p>
+    </section>
+
+    <section id="skills" class="card" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <h2 id="skills-heading">Key Technical Skills</h2>
+        <p class="section-note">Core technologies and tools I am learning and practicing.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-group">
+          <h3>Web Fundamentals</h3>
+          <ul class="skill-list">
+            <li>Semantic HTML5</li>
+            <li>CSS3 &amp; Custom Properties</li>
+            <li>Flexbox &amp; CSS Grid</li>
+            <li>Responsive Web Design</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3>Programming &amp; UI</h3>
+          <ul class="skill-list">
+            <li>JavaScript (ES6+)</li>
+            <li>DOM Manipulation</li>
+            <li>Basic Accessibility (ARIA, Alt Text)</li>
+            <li>UI Layout &amp; Typography</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3>Developer Workflow</h3>
+          <ul class="skill-list">
+            <li>VS Code</li>
+            <li>Git &amp; GitHub</li>
+            <li>Chrome DevTools</li>
+            <li>Clean Documentation (Markdown)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="links" class="card" aria-labelledby="links-heading">
+      <div class="section-header">
+        <h2 id="links-heading">Connect With Me</h2>
+        <p class="section-note">Find my code, updates, and contact links below.</p>
+      </div>
+
+      <ul class="social-list">
+        <li>
+          <a
+            href="https://github.com/luck2503y"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 12 .5Z" />
+            </svg>
+            <span>
+              <strong>GitHub</strong>
+              <small>github.com/luck2503y</small>
+            </span>
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:luckysisodiya2503@gmail.com" class="social-link">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>
+              <strong>Email</strong>
+              <small>luckysisodiya2503@gmail.com</small>
+            </span>
+          </a>
+        </li>
+
+        <!-- Add your LinkedIn profile here when ready:
+        <li>
+          <a
+            href="https://www.linkedin.com/in/your-profile"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+          >
+            <span>
+              <strong>LinkedIn</strong>
+              <small>linkedin.com/in/your-profile</small>
+            </span>
+          </a>
+        </li>
+        -->
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Lucky Sisodiya. Built with semantic HTML5 and CSS3.</p>
+      <p class="footer-meta">Nexus Internship · Assignment 1</p>
+    </div>
+  </footer>
+</body>
+</html>
